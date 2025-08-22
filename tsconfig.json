@@ -1,0 +1,55 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Environment Settings
+    // See also https://aka.ms/tsconfig/module
+    // Use CommonJS modules (for Node.js)
+    // Uses CommonJS modules (require()/module.exports), which is the standard for Node.js
+    "module": "commonjs",
+
+    // Output JavaScript uses ES2020 features
+    // Compiled code will use ES2022 features (latest stable ECMAScript version)
+    "target": "es2022",
+
+    // File Layout
+    // Purpose: Specifies where TypeScript source files are located
+    // Meaning: All .ts files should be in the src directory
+    "rootDir": "./src",
+
+    // Purpose: Specifies where the compiled JavaScript files will be placed
+    // Meaning: All compiled files will be output to the dist directory
+    "outDir": "./dist",
+
+    // Recommended Options
+    "strict": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true
+  },
+
+  // Purpose: Which files to compile
+  // Meaning: All files in src directory and its subdirectories
+  // Pattern: **/* means "any file in any subdirectory"
+  "include": ["src/**/*"],
+
+  // Purpose: Which files/directories to ignore
+  // Meaning: Ignore node_modules and dist directories, and any .spec.ts files (test files)
+  "exclude": ["node_modules", "dist", "**/*.spec.ts"] // Ignore these directories
+
+  // Other Outputs
+  // "sourceMap": true,
+  // "declaration": true,
+  // "declarationMap": true,
+
+  // Style Options
+  // "noImplicitReturns": true,
+  // "noImplicitOverride": true,
+  // "noUnusedLocals": true,
+  // "noUnusedParameters": true,
+  // "noFallthroughCasesInSwitch": true,
+  // "noPropertyAccessFromIndexSignature": true,
+}
